@@ -1,2 +1,2 @@
-# NAME:
-# STUDENT ID:
+# NAME: นางสาวปริยาภัทร  พิใจ
+# STUDENT ID: 690610705
